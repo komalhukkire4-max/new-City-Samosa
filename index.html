@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Samosa | सिटी समोसा</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+    <img src="images/logo.jpeg" alt="City Samosa Logo" class="logo-image">
+    <div>
+        <h1>CITY SAMOSA</h1>
+        <p>सिटी समोसा</p>
+    </div>
+</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#menu">Menu</a>
+            <a href="#party">Party Booking</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <p class="welcome">WELCOME TO</p>
+        <h2>CITY SAMOSA</h2>
+        <h3>चविष्ट नाश्ता, प्रत्येक क्षणासाठी!</h3>
+        <p>Fresh Taste • Quality Food • Happy Moments</p>
+        <a href="#menu" class="btn">Explore Our Menu</a>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Us | आमच्याबद्दल जाणून घ्या</h2>
+        <p>
+            Welcome to City Samosa! Established in 2023,
+            we serve delicious snacks with a focus on taste and quality.
+        </p>
+        <p>
+            City Samosa मध्ये तुमचे स्वागत आहे!
+            2023 पासून आम्ही चविष्ट नाश्ता देण्याचा प्रयत्न करत आहोत.
+        </p>
+
+        <div class="features">
+            <div>🌿 Fresh Food</div>
+            <div>⭐ Quality & Taste</div>
+            <div>✨ Clean Preparation</div>
+            <div>❤️ Customer Satisfaction</div>
+        </div>
+
+    <button class="gallery-toggle" onclick="toggleGallery('shop-gallery')">
+    Our Shop | आमचे दुकान +
+</button>
+<div id="shop-gallery" class="gallery" style="display:none;"></div>
+
+<button class="gallery-toggle" onclick="toggleGallery('shop-videos')">
+
+</button>
+<div id="shop-videos" class="gallery" style="display:none;"></div>    
+    </section>
+<section id="menu" class="section">
+    <h2>Our Menu | आमचा मेन्यू</h2>
+    <div id="menu-price-card" class="menu-price-card"></div>
+    <p>Explore our delicious food collection.</p>
+    <div id="menu-categories"></div>
+</section>
+
+    <section id="party" class="section party">
+        <h2>Party Booking | पार्टी बुकिंग</h2>
+        <p class="party-quote">
+            प्रत्येक आनंदाच्या क्षणाची चव, फक्त City Samosa सोबत!
+        </p>
+        <div class="party-list">
+            <div>🎂 Birthday Party</div>
+            <div>💍 Wedding Functions</div>
+            <div>👨‍👩‍👧 Family Functions</div>
+            <div>🎓 School / College Events</div>
+            <div>🍽️ Bulk Orders</div>
+        </div>
+        <p>Make your celebrations more delicious with City Samosa!</p>
+    </section>
+
+    
+<section id="contact" class="section">
+    <h2>Contact Us | संपर्क</h2>
+    <p>We would love to serve you!</p>
+
+    <div id="contact-details">
+        <p>📍 <strong>Shop Address:</strong><br>
+        Dyandeep Niwas, Sector 29, Pradhikaran, Ravet,
+        Dharmraj Chowk, Pune – 411033</p>
+
+        <p>👩 <strong>Contact Person:</strong> Mira Kushvaha</p>
+
+        <p>📞 <strong>Mobile:</strong> +91 7703 044 449</p>
+
+        <p>🕘 <strong>Opening Hours:</strong> 9:00 AM – 10:00 PM</p>
+
+        <div class="contact-buttons">
+            <a href="tel:+917703044449" class="contact-btn">
+                📞 Call Now
+            </a>
+
+            <a href="https://wa.me/917703044449"
+               target="_blank" class="contact-btn whatsapp-btn">
+                WhatsApp Us
+            </a>
+        </div>
+    </div>
+
+    <div id="map">
+        <iframe
+            src="https://www.google.com/maps?q=Dharmraj+Chowk,+Ravet,+Pune+411033&output=embed"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+</section>
+
+
+    <footer>
+        <h3>CITY SAMOSA | सिटी समोसा</h3>
+        <p>Thank you for visiting us!</p>
+        <p>© 2026 City Samosa. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
